@@ -1,5 +1,5 @@
 import { test , Page , expect, BrowserContext} from "@playwright/test";
-import { loginstandarduser } from "../functions/loginpage";
+import { loginstandarduser } from "../pages/loginpage";
 
 test.beforeEach('go to webpage', async ({ page }) => {
     await page.goto('https://www.saucedemo.com/');
